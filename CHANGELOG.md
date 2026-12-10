@@ -5,6 +5,19 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 <!-- changelog -->
 
+## [v0.2.0](https://github.com/mrdotb/live_react_examples/compare/v0.1.0...v0.2.0) (2026-12-10)
+
+
+
+
+### Features:
+
+* add umami analytics by mrdotb
+
+### Bug Fixes:
+
+* stop git_ops warning on standard git trailers by mrdotb
+
 ## [v0.1.0](https://github.com/mrdotb/live_react_examples/commits/v0.1.0) (2026-09-02)
 
 ### Features:
